@@ -26,4 +26,7 @@ Steps to approach testing:
 1. Gather/Walkthrough the application details.
 2. Create Testplan.
 3. Explore the application with mindmap.
-4. Create test sen
+4. Create test plan
+5. Write test scenarios
+6. Write test cases for each scenario
+7. Execute test cases
