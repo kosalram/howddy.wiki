@@ -23,10 +23,20 @@ Add-on Learnings
 
 Steps to approach testing:
 
-1. Gather/Walkthrough the application details.
-2. Create Testplan.
-3. Explore the application with mindmap.
+1. Gather/Walkthrough the application details
+2. Create Test plan
+3. Explore the application with mind map
 4. Create test plan
-5. Write test scenarios
-6. Write test cases for each scenario
-7. Execute test cases
+5. Write test scenarios for functional 
+6. Prioritizing the scenarios
+7. Write test cases for each scenario
+8. Prioritizing the test cases
+8. Write test scenarios for UI
+9. Write test cases for UI
+10. Do Smoke test by identifying Major or critical functionalities of the application.
+. Execute test cases
+
+
+Tools:
+1. Spell and grammar checker
+      https://www.reverso.net/spell-checker/english-spelling-grammar/
