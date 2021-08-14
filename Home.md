@@ -34,6 +34,7 @@ Steps to approach testing:
 8. Write test scenarios for UI
 9. Write test cases for UI
 10. Do Smoke test by identifying Major or critical functionalities of the application.
+11. 
 . Execute test cases
 
 
