@@ -43,3 +43,6 @@ Tools:
 
 Projects:
 
+OOPS in Automation Framework:
+
+https://www.softwaretestingmaterial.com/oops-concept-in-automation-framework/
