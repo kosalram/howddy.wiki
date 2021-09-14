@@ -31,11 +31,16 @@ Steps to approach testing:
 6. Prioritizing the scenarios
 7. Write test cases for each scenario
 8. Prioritizing the test cases
-8. Write test scenarios for UI
-9. Write test cases for UI
-10. Do Smoke test by identifying Major or critical functionalities of the application.
-11. 
-. Execute test cases
+9. Review scenarios
+10. Write test scenarios for UI
+11. Write test cases for UI
+12. Review scenarios
+13. Review scenarios
+14. Environment Setup and Build deployment
+15. Test Execution
+16. Bug Reporting and Tracking
+17. Sanity Testing, Re-Testing and Regression Testing
+18. Test Sign off
 
 
 Tools:
