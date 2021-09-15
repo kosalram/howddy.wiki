@@ -35,7 +35,7 @@ Steps to approach testing:
 10. Environment Setup and Build deployment
 11. Test Execution
 12. Bug Reporting and Tracking
-13. Sanity Testing, Re-Testing and Regression Testing
+13. Test phases - Smoke, Sanity Testing, Re-Testing and Regression Testing
 14. Test Sign off
 
 
