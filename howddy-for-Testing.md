@@ -55,7 +55,7 @@ Steps to approach testing:
        - Testing can be done on each build will consider as one cycle. So as build grows cycles also grows.
 
      - Re-testing (This can done on getting every new build, Test the fixed bugs again)
-     - Regression testing (This can done on getting every new build, Test the other functionalities related to fixed bugs )
+     - Regression testing (Test the other functionalities related to fixed bugs)
      - Progression testing (Executing all the test cases)
 
 14. Test Sign off
