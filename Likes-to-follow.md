@@ -35,13 +35,13 @@
 * Now—stop reading—go achieve something today!
 * ###############################################
 
-*     How many hours of sleep are sufficient for you to be alert throughout the day?
-*     What kind of physical movement keeps you feeling in shape and pain-free?
-*     What nourishment keeps up your energy and makes you feel satisfied?
-*     Which people do you enjoy spending time with?
-*     How can you find ways to be outside?
-*     How can you connect with yourself and find your spiritual center?
-*     What activities give you joy (a hobby, reading, volunteering, etc.)?
+* How many hours of sleep are sufficient for you to be alert throughout the day?
+* What kind of physical movement keeps you feeling in shape and pain-free?
+* What nourishment keeps up your energy and makes you feel satisfied?
+* Which people do you enjoy spending time with?
+* How can you find ways to be outside?
+* How can you connect with yourself and find your spiritual center?
+* What activities give you joy (a hobby, reading, volunteering, etc.)?
 * ###############################################
 
 * Choose your task.
