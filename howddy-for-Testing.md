@@ -20,7 +20,6 @@ Add-on Learnings
 7. Learning different popular Programming Languages like Python, C#, JavaScript etc. 
 8. Learning latest Test Automation Tools
 
-
 Steps to approach testing:
 
 1. Gather/Walkthrough the application details
@@ -33,11 +32,40 @@ Steps to approach testing:
 8. Prioritizing the test cases
 9. Review test cases
 10. Environment Setup and Build deployment
-11. Test Execution
-12. Bug Reporting and Tracking
-13. Test phases - Smoke, Sanity Testing, Re-Testing and Regression Testing
-14. Test Sign off
+        Release notes along with the build
+	   - What new functionality implemented
+	   - What are the fixes available
+	   - Installation / Deployment steps
+11. Test Execution Reporting
+12. Bug Reporting
+13. Test phases
 
+    Smoke Test
+	- Testing build installation and stability(Critical/Showstopper/Blocker)
+
+    Sanity Testing
+	- Testing Basic functionality (Tester Acceptance Test [TAT], Build Verification Test [BVT], Shakedown test) 
+	- URL is working or not
+	- Page is displayed or not
+	- Login is working or not
+	- All the elements and components are displayed or not
+
+   Functional Testing
+     Test Cycles
+       - Testing can be done on each build will consider as one cycle. So as build grows cycles also grows.
+
+     - Re-testing (This can done on getting every new build, Test the fixed bugs again)
+     - Regression testing (This can done on getting every new build, Test the other functionalities related to fixed bugs )
+     - Progression testing (Executing all the test cases)
+
+14. Test Sign off
+        Management team conducts a review meeting along with the team and discuss the following items,
+
+	  - All test cases are executed and pass.
+	  - All the bugs closed.
+	  - There are no priority0, p1 and p2 bugs 
+
+      Handover the final build/certified build to the UAT team.
 
 Tools:
 1. Spell and grammar checker [reverso]( https://www.reverso.net/spell-checker/english-spelling-grammar/)
