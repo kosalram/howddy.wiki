@@ -32,13 +32,11 @@ Steps to approach testing:
 7. Write test cases for each scenario
 8. Prioritizing the test cases
 9. Review test cases
-10. Write test scenarios for UI
-11. Write test cases for UI
-12. Environment Setup and Build deployment
-13. Test Execution
-14. Bug Reporting and Tracking
-15. Sanity Testing, Re-Testing and Regression Testing
-16. Test Sign off
+10. Environment Setup and Build deployment
+11. Test Execution
+12. Bug Reporting and Tracking
+13. Sanity Testing, Re-Testing and Regression Testing
+14. Test Sign off
 
 
 Tools:
