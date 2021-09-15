@@ -28,18 +28,17 @@ Steps to approach testing:
 3. Explore the application with mind map
 4. Write test scenarios for functional (what to test?)
 5. Prioritizing the scenarios
-6. Write test cases for each scenario
-7. Prioritizing the test cases
-10. Review scenarios
-11. Write test scenarios for UI
-12. Write test cases for UI
-13. Review scenarios
-14. Review scenarios
-15. Environment Setup and Build deployment
-16. Test Execution
-17. Bug Reporting and Tracking
-18. Sanity Testing, Re-Testing and Regression Testing
-19. Test Sign off
+6. Review scenarios
+7. Write test cases for each scenario
+8. Prioritizing the test cases
+9. Review test cases
+10. Write test scenarios for UI
+11. Write test cases for UI
+12. Environment Setup and Build deployment
+13. Test Execution
+14. Bug Reporting and Tracking
+15. Sanity Testing, Re-Testing and Regression Testing
+16. Test Sign off
 
 
 Tools:
