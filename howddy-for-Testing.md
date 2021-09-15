@@ -26,7 +26,7 @@ Steps to approach testing:
 1. Gather/Walkthrough the application details
 2. Create Test plan
 3. Explore the application with mind map
-4. Write test scenarios for functional (What are the areas need to be tested?)
+4. Write test scenarios for functional (what to test?)
 5. Prioritizing the scenarios
 6. Write test cases for each scenario
 7. Prioritizing the test cases
