@@ -67,8 +67,6 @@ Steps to approach testing:
 
       Handover the final build/certified build to the UAT team.
 
-Tools:
-1. Spell and grammar checker [reverso]( https://www.reverso.net/spell-checker/english-spelling-grammar/)
 
 Projects:
 
