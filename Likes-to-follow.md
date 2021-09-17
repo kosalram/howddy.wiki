@@ -52,7 +52,7 @@
 * Repeat three more times, then take a longer break.
 * ###############################################
 
-* Judger Mindset
+Judger Mindset
 * Human Nature
 * Reactive and automatic
 * Know-it-already
@@ -69,7 +69,7 @@
 * Possibilities limited
 * Primary mood: protective
 
-* Judger Questions
+Judger Questions
 * What's wrong?
 * Who's to blame?
 * How can I be in control?
@@ -79,7 +79,7 @@
 * Why bother
 * ###############################################
 
-* Learner Mindset
+Learner Mindset
 * Human spirit
 * Responsive and reflective
 * Appreciates not-knowing
@@ -95,7 +95,7 @@
 * Possibilities unlimited
 * Primary mood: curious
 
-* Learner Questions
+Learner Questions
 * What works?
 * What am I responsible for?
 * What are my choices?
