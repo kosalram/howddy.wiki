@@ -51,3 +51,56 @@
 * Take a few minute break (I like to take five minutes).
 * Repeat three more times, then take a longer break.
 * ###############################################
+
+* Judger Mindset
+* Human Nature
+* Reactive and automatic
+* Know-it-already
+* Judgmental and intolerant
+* Inflexible and rigid
+* Righteous; Criticizes
+* Fears differences
+* Own point of view only
+* Relationships are win-lose
+* Feedback seen as rejection
+* Debate
+* Own construction
+* Seeks to attack or defend
+* Possibilities limited
+* Primary mood: protective
+
+* Judger Questions
+* What's wrong?
+* Who's to blame?
+* How can I be in control?
+* How could I lose?
+* How could I get hurt?
+* Why is he so stupid and frustrating?
+* Why bother
+* ###############################################
+
+* Learner Mindset
+* Human spirit
+* Responsive and reflective
+* Appreciates not-knowing
+* Accepting and supportive
+* Flexible and adaptive
+* Inquiring; critiques
+* Values differences
+* Relationships are win-win
+* Feedback seen as worthwhile
+* Dialogue
+* Co-construction
+* Seeks to resolve and create
+* Possibilities unlimited
+* Primary mood: curious
+
+* Learner Questions
+* What works?
+* What am I responsible for?
+* What are my choices?
+* What's useful about this?
+* What can I learn?
+* What's the other person thinking, feeling, needing?
+* What's possible?
+* ###############################################
