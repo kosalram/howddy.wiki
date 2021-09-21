@@ -7,4 +7,5 @@ Welcome to the howddy Tasks!
 
 
 Left:
-https://openstartup.tm/?ref=producthunt
+https://openstartup.tm
+https://betalist.com/
