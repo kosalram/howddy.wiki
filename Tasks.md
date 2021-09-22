@@ -11,4 +11,13 @@ https://openstartup.tm
 
 https://betalist.com/
 
-Broken Link Finder: https://www.drlinkcheck.com/
+Broken Link Finder Website:
+
+https://www.drlinkcheck.com/
+
+Spell Checker Website:
+
+https://www.w3.org/2002/01/spellchecker
+
+Chrome Extensions,
+Current page broken link checker : BROKEN LINK CHECKER (Powered by atomseo.com, 2021)
