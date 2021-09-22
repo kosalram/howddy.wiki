@@ -67,6 +67,16 @@ Steps to approach testing:
 
       Handover the final build/certified build to the UAT team.
 
+Web Testing:
+
+https://www.softwaretestinghelp.com/web-application-testing/
+
+* Functionality Testing (UI components, Links, Cookies, Forms, Website process flow etc.)
+* Usability Testing (Appearance, Navigation, Content etc.)
+* Interface Testing (Web server and Application server)
+* Compatibility Testing (Browsers, Devices, Operating systems)
+* Performance Testing (Load, Stress etc)
+* Security Testing (URLs, CAPTCHA, FTP etc.)
 
 Projects:
 
