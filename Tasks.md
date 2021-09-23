@@ -11,6 +11,8 @@ https://openstartup.tm
 
 https://betalist.com/
 
+https://www.failory.com/startups
+
 Broken Link Finder Website:
 
 https://www.drlinkcheck.com/
