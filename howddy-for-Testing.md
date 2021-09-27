@@ -24,6 +24,8 @@ Steps to approach testing:
 
 1. Gather/Walkthrough the application details
 2. Create Test plan
+      https://www.browserstack.com/guide/test-planning
+      https://www.browserstack.com/guide/software-testing-strategies-and-approaches
 3. Explore the application with mind map
 4. Write test scenarios for functional (what to test?)
 5. Prioritizing the scenarios
