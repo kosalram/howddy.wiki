@@ -6,12 +6,16 @@ Welcome to the howddy Tasks!
    (https://github.com/kosalram/howddy/wiki/howddy-for-Testing)
 
 
-Left:
+Product Launching Sites:
 https://openstartup.tm
-
 https://betalist.com/
-
 https://www.failory.com/startups
+https://www.launchingnext.com/startups/
+https://www.springwise.com/search?q=
+https://www.workatastartup.com/jobs
+https://www.ycombinator.com/companies
+https://www.reddit.com/r/SideProject/
+
 
 Broken Link Finder Website:
 
