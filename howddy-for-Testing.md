@@ -29,7 +29,7 @@ Steps to approach testing:
       https://www.browserstack.com/guide/types-of-testing
 3. Explore the application with mind map
 4. Write test scenarios for functional (what to test?)
-       * Test Scenario (https://www.guru99.com/test-scenario.html)
+   * Test Scenario (https://www.guru99.com/test-scenario.html)
 5. Prioritizing the scenarios
 6. Review scenarios
 7. Write test cases for each scenario
