@@ -22,6 +22,8 @@ Add-on Learnings
 
 Steps to approach testing:
 
+### **** We need to test smarter not harder and we need a process for that ****
+
 1. Gather/Walkthrough the application details
 2. Create Test plan
       https://www.browserstack.com/guide/test-planning
@@ -31,6 +33,7 @@ Steps to approach testing:
 4. Write test scenarios for functional (what to test?)
    * Test Scenario (https://www.guru99.com/test-scenario.html)
 5. Prioritizing the scenarios
+   * We need to proactively think about all high risk scenarios that could possibly happen in production
 6. Review scenarios
 7. Write test cases for each scenario
 8. Prioritizing the test cases
@@ -95,3 +98,81 @@ Nexus Repository OSS is an open source repository that supports many artifact fo
 Website Launch Checklist:
 
 https://websitesetup.org/website-launch-checklist/
+
+# Best Practices in Software Test Planning and Design
+
+### Module 1: Concepts and Terminology
+Purpose of Software Testing
+Testing defined
+Testing concepts and test design methodology
+Requirements and user stories
+Scenarios and scenario-based development and testing
+Test cases
+Test scripts/procedures
+Strategies for Software Testing
+Black box/Glass box/Gray box testing
+
+### Module 2: Best Software Testing Practices
+Testing without requirements or with poor requirements
+Coping with fast pace incremental and highly iterative development processes
+Quality requirements: the unspoken of and the untestable
+Pre-designed tests Vs ad hoc testing
+Systematic Negative Testing (no guessing)
+Tracking your test execution progress for effective status reporting
+Getting the most out of your Regression Testing
+Understanding the Test process: Test Planning, Test Design, and Test Execution
+Different Test Automation tools
+Static Testing
+
+### Module 3: Testing levels
+Unit testing
+Integration testing
+System testing
+Major areas of systems testing
+Usability and GUI testing
+GUI navigation diagrams
+User acceptance
+
+### Module 4: Test Case Design Techniques for Unit, system and user acceptance testing
+Strategies for generating test cases
+Requirements-Based Test Design Techniques
+Equivalence Class Partitioning
+Boundary Value Analysis
+Cause-Effect Diagram
+Decision Tables 
+Code-Based Test
+Statement/decision/condition coverage
+Path coverage
+Program complexity and basis path coverage
+
+### Module 5: System and User Acceptance Test Planning
+Why plan
+Developing a test strategy
+Test documentation
+Components of a test plan
+A test plan template
+Creating a systems test plan
+Identification of the test plan
+Systems test environment
+Systems test objectives and scope
+Systems test approach
+Systems test staffing and responsibilities
+Hardware/software/network requirements
+Testing tools
+Systems test deliverables
+Systems test tasks
+
+### Module 6: Systems Test Design
+Test design basics
+Test design activities
+Deliverables of the test design phase
+Major areas of system testing
+Business requirement testing
+Preparing the Test Design Specification
+Defining test conditions
+Testing for missing business requirements
+Defining test cases
+Identifying data needed to execute tests
+Defining baseline data
+Determining expected results
+Defining test cycles
