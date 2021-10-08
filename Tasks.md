@@ -1,7 +1,8 @@
 Welcome to the howddy Tasks!
 
 ### Product to practice:
-* Practice installation
+* Practice installation (https://github.com/almarklein/timetagger)
+
 
 1. Select a product
 2. Do the steps to approach testing 
