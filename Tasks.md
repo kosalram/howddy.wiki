@@ -1,5 +1,7 @@
 Welcome to the howddy Tasks!
 
+### Product to practice:
+* Practice installation
 
 1. Select a product
 2. Do the steps to approach testing 
