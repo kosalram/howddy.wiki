@@ -1,5 +1,7 @@
 Welcome to the howddy wiki for Testing!
 
+!Taste before you serve!
+
 The below is the plan for a better Software Testing Career:
 
 1. Start with learning of Manual Testing
