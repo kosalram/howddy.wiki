@@ -2,6 +2,15 @@ Welcome to the howddy wiki for Testing!
 
 !Taste before you serve!
 
+### Content----------------
+- Does your team spend too much time fixing bugs?
+- Does your team know how to prevent bugs in the first place?
+- Are you sure you are delivering features that have been fully tested?
+- Do your acceptance criteria really cover every aspect of the user story?
+- Do these acceptance criteria expose all extreme and abnormal scenarios?
+- Most importantly, how are you doing in regression test?
+### Content----------------
+
 The below is the plan for a better Software Testing Career:
 
 1. Start with learning of Manual Testing
