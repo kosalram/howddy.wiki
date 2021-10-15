@@ -13,6 +13,7 @@ Product Launching Sites:
 * https://openstartup.tm
 * https://betalist.com/
 * https://makerlead.com/
+* https://www.indiehackers.com/
 * https://www.failory.com/startups
 * https://www.launchingnext.com/startups/
 * https://www.springwise.com/search?q=
