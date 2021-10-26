@@ -3,11 +3,21 @@ Manual Testing Tools:
 1. Capture Workflow - [tango](http://tango.us/)
 2. Spell and grammar checker [reverso]( https://www.reverso.net/spell-checker/english-spelling-grammar/)
 3. Test Management Tool - TestLink (https://www.tutorialspoint.com/testlink/index.htm)
-###Cross Browser Testing:
+
+***
+
+Cross Browser Testing:
 1. Browsershots - https://browsershots.org/
 2. Turbo.net - https://turbo.net/
-###Random Data:
+
+***
+
+
+Random Data:
 1. Test Data Generation - https://generatedata.com/generator
+
+***
+
 
 Load and Stress Testing:
 1. Apache JMeter (Load)
