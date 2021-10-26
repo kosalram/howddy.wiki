@@ -6,6 +6,8 @@ Manual Testing Tools:
 Cross Browser Testing:
 1. Browsershots - https://browsershots.org/
 2. Turbo.net - https://turbo.net/
+Random Data:
+1. Test Data Generation - https://generatedata.com/generator
 
 Load and Stress Testing:
 1. Apache JMeter (Load)
