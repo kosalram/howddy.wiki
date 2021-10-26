@@ -34,7 +34,7 @@ Add-on Learnings
 Steps to approach testing:
 
 ### **** We need to test smarter not harder and we need a process for that ****
-
+### **** https://www.browserstack.com/guide/manual-testing-tutorial
 1. Gather/Walkthrough the application details
 2. Create Test plan
       https://www.browserstack.com/guide/test-planning
