@@ -1,8 +1,8 @@
 ### Technologies
 
 **Test tools:**
-Cypress
-TypeScript
+Cypress,
+TypeScript, firebase
 
 **Knowledge About**
 Front-end frameworks such as Vue.js
